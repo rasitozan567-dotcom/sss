@@ -1,0 +1,70 @@
+/* Sayfa genel ayarları */
+body {
+    background-color: #f4f4f4; /* Açık gri arka plan */
+    font-family: Arial, sans-serif;
+    display: flex; /* Kartı dikey ve yatayda ortala */
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Profil Kartı Ana Stili */
+.profile-card {
+    width: 350px;
+    background-color: #ffffff;
+    border-radius: 15px; /* Köşeleri yuvarlat */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); /* 3D derinlik için gölge */
+    padding: 30px;
+    text-align: center; /* İçindeki metinleri ortala */
+}
+
+/* Profil Resmi Stili */
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* Resmi daire yap */
+    object-fit: cover; /* Resmi kesmeden sığdır */
+    border: 5px solid #ffb300; /* Sarı bir dış çerçeve */
+    margin-bottom: 20px;
+}
+
+/* Başlık ve Takım/Mevkii Stilleri */
+.name {
+    color: #333;
+    margin: 10px 0 5px 0;
+    font-size: 1.8em;
+}
+
+.team {
+    color: #888;
+    margin-bottom: 20px;
+    font-size: 1.1em;
+    font-weight: normal;
+}
+
+/* İstatistikler Bölümü */
+.stats {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    border-left: 4px solid #f90; /* Solunda renkli çizgi */
+}
+
+.stats p {
+    margin: 5px 0;
+    color: #555;
+    font-size: 0.95em;
+}
+
+.stats strong {
+    color: #333;
+}
+
+/* Biyografi Metni */
+.bio {
+    color: #666;
+    line-height: 1.6; /* Okunurluğu artırmak için satır aralığı */
+    text-align: justify; /* Metni yasla */
+}
